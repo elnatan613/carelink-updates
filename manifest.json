@@ -1,13 +1,13 @@
 {
     "schema": 1,
-    "issuedAtMs": 1795729793107,
+    "issuedAtMs": 1795952752365,
     "protocolVersion": 1,
     "artifacts": [
         {
             "target": "PHONE",
             "packageName": "il.carelink.companion",
-            "versionCode": 25,
-            "versionName": "0.3.22",
+            "versionCode": 26,
+            "versionName": "0.3.23",
             "minSdk": 31,
             "abis": [
                 "arm64-v8a",
@@ -15,10 +15,10 @@
                 "x86",
                 "x86_64"
             ],
-            "sha256": "706f5b3f9decc3185405234abd80e2d248585a5e67149f467ac9c2fd6f6217f7",
-            "sizeBytes": 69364926,
+            "sha256": "0d53a6d91b1933f73fded1edecb8acc2c0b575a53c0d8795c9615f91c29e94dc",
+            "sizeBytes": 69364938,
             "signerSha256": "ee5037c102b3f1543e71b2a320e88ada7a2999a452a6444a84f00cd55de30894",
-            "file": "phone-0.3.22-25.apk"
+            "file": "phone-0.3.23-26.apk"
         },
         {
             "target": "WATCH",
@@ -38,5 +38,5 @@
             "file": "watch-0.3.15-17.apk"
         }
     ],
-    "notesHe": "עדכון לפנים של שעון הרטרו מטפל בחיתוך של קשתות הצעדים והסוללה בשולי התצוגה. אחרי עדכון CareLink, פתחו את ״השעון שלי״ ובחרו ״התקנת פני השעון הרטרו״."
+    "notesHe": "קשת הצעדים ברטרו משתמשת בהתקדמות ליעד היומי שהשעון מדווח גם כששדה הצעדים מספק רק מספר. אחרי עדכון CareLink, פתחו את ״השעון שלי״ ובחרו ״התקנת פני השעון הרטרו״."
 }
