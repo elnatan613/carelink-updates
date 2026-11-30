@@ -1,13 +1,13 @@
 {
     "schema": 1,
-    "issuedAtMs": 1795952752365,
+    "issuedAtMs": 1796060452861,
     "protocolVersion": 1,
     "artifacts": [
         {
             "target": "PHONE",
             "packageName": "il.carelink.companion",
-            "versionCode": 26,
-            "versionName": "0.3.23",
+            "versionCode": 27,
+            "versionName": "0.3.24",
             "minSdk": 31,
             "abis": [
                 "arm64-v8a",
@@ -15,10 +15,10 @@
                 "x86",
                 "x86_64"
             ],
-            "sha256": "0d53a6d91b1933f73fded1edecb8acc2c0b575a53c0d8795c9615f91c29e94dc",
-            "sizeBytes": 69364938,
+            "sha256": "729ee4b1fef3372cd8cf1ed321556deafca0ed7d5aba24c4006960907ea3e8e0",
+            "sizeBytes": 69355470,
             "signerSha256": "ee5037c102b3f1543e71b2a320e88ada7a2999a452a6444a84f00cd55de30894",
-            "file": "phone-0.3.23-26.apk"
+            "file": "phone-0.3.24-27.apk"
         },
         {
             "target": "WATCH",
@@ -38,5 +38,5 @@
             "file": "watch-0.3.15-17.apk"
         }
     ],
-    "notesHe": "קשת הצעדים ברטרו משתמשת בהתקדמות ליעד היומי שהשעון מדווח גם כששדה הצעדים מספק רק מספר. אחרי עדכון CareLink, פתחו את ״השעון שלי״ ובחרו ״התקנת פני השעון הרטרו״."
+    "notesHe": "לוח השעון הרטרו קיבל רקע שחור ושורת תאריכים עם התאריך העברי והתאריך הלועזי. מזג האוויר והדופק מופיעים בשורה התחתונה. אחרי עדכון CareLink, פתחו את ״השעון שלי״ ובחרו ״התקנת פני השעון הרטרו״."
 }
