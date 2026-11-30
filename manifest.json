@@ -1,13 +1,13 @@
 {
     "schema": 1,
-    "issuedAtMs": 1796060452861,
+    "issuedAtMs": 1796065809472,
     "protocolVersion": 1,
     "artifacts": [
         {
             "target": "PHONE",
             "packageName": "il.carelink.companion",
-            "versionCode": 27,
-            "versionName": "0.3.24",
+            "versionCode": 28,
+            "versionName": "0.3.25",
             "minSdk": 31,
             "abis": [
                 "arm64-v8a",
@@ -15,10 +15,10 @@
                 "x86",
                 "x86_64"
             ],
-            "sha256": "729ee4b1fef3372cd8cf1ed321556deafca0ed7d5aba24c4006960907ea3e8e0",
-            "sizeBytes": 69355470,
+            "sha256": "c6a3d1f290cb8ce20b940ec12f26b96dfc33982f0e6b8ca2ba4296e08cc0bf9d",
+            "sizeBytes": 69363086,
             "signerSha256": "ee5037c102b3f1543e71b2a320e88ada7a2999a452a6444a84f00cd55de30894",
-            "file": "phone-0.3.24-27.apk"
+            "file": "phone-0.3.25-28.apk"
         },
         {
             "target": "WATCH",
@@ -38,5 +38,5 @@
             "file": "watch-0.3.15-17.apk"
         }
     ],
-    "notesHe": "לוח השעון הרטרו קיבל רקע שחור ושורת תאריכים עם התאריך העברי והתאריך הלועזי. מזג האוויר והדופק מופיעים בשורה התחתונה. אחרי עדכון CareLink, פתחו את ״השעון שלי״ ובחרו ״התקנת פני השעון הרטרו״."
+    "notesHe": "בלוח הרטרו הורחבו הגרף, הקו שמתחת לתאריכים והשעה. תצוגות מזג האוויר והדופק גדלו. אחרי עדכון CareLink, פתחו את ״השעון שלי״ ובחרו ״התקנת פני השעון הרטרו״."
 }
