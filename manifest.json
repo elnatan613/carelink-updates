@@ -1,13 +1,13 @@
 {
     "schema": 1,
-    "issuedAtMs": 1796065809472,
+    "issuedAtMs": 1796142679838,
     "protocolVersion": 1,
     "artifacts": [
         {
             "target": "PHONE",
             "packageName": "il.carelink.companion",
-            "versionCode": 28,
-            "versionName": "0.3.25",
+            "versionCode": 29,
+            "versionName": "0.3.26",
             "minSdk": 31,
             "abis": [
                 "arm64-v8a",
@@ -15,10 +15,10 @@
                 "x86",
                 "x86_64"
             ],
-            "sha256": "c6a3d1f290cb8ce20b940ec12f26b96dfc33982f0e6b8ca2ba4296e08cc0bf9d",
-            "sizeBytes": 69363086,
+            "sha256": "6b0daf5ffb2254a438ed8163cf1b7c28c29e54ff8f4852054a4ea0b6d2e9cf80",
+            "sizeBytes": 69361698,
             "signerSha256": "ee5037c102b3f1543e71b2a320e88ada7a2999a452a6444a84f00cd55de30894",
-            "file": "phone-0.3.25-28.apk"
+            "file": "phone-0.3.26-29.apk"
         },
         {
             "target": "WATCH",
@@ -38,5 +38,5 @@
             "file": "watch-0.3.15-17.apk"
         }
     ],
-    "notesHe": "בלוח הרטרו הורחבו הגרף, הקו שמתחת לתאריכים והשעה. תצוגות מזג האוויר והדופק גדלו. אחרי עדכון CareLink, פתחו את ״השעון שלי״ ובחרו ״התקנת פני השעון הרטרו״."
+    "notesHe": "קשתות הצעדים והסוללה בלוח הרטרו הוזזו מעט פנימה והערכים שלהן הוגדלו. שעת הזריחה והסמל שלה הונמכו מעט. אחרי עדכון CareLink, פתחו את ״השעון שלי״ ובחרו ״התקנת פני השעון הרטרו״."
 }
